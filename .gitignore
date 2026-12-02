@@ -1,0 +1,16 @@
+# Build output and local configuration
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.idea/
+**/local.properties
+**/keystore.properties
+/dist/
+*.apk
+*.apks
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.log

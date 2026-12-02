@@ -1,0 +1,22 @@
+RevX CarWithin for Android
+独立维护者（Maintainer）：lumivareth
+
+上游 CarWithin
+Copyright © 2026 xmz28
+https://github.com/xmz28/CarWithin
+
+RevX CarWithin 基于 CarWithin Android 1.0.0 的源码改编，部分仪表适配参考了 CarWithin 1.0.6。本项目由 lumivareth 独立维护。各版本的改动可在 App「设置 → 关于 → 版本记录」查看。
+
+修改日期为 2026-12-02。
+
+本项目按 GNU Affero General Public License, version 3（AGPL-3.0）分发。许可证允许依其条款运行、复制、修改及重新分发本软件。本软件不提供担保。完整许可证在此页的「GNU AGPL 3.0 许可证」以及源码根目录 LICENSE 中可查阅。
+
+Ninebot Pro（xmz28）
+https://github.com/xmz28/ninebot_pro
+上游 CarWithin 从 Ninebot Pro 移植了 P2P 设备核验、仪表传输、视频编码及相关测试，迁移基线为 0cf3a6e 加上游适配。
+
+CarNine（xiaolu5hao）
+https://github.com/xiaolu5hao/CarNine-Ninebot
+CarLife 会话与软件解码的上游来源，按 Apache 2.0 分发。原版权和致谢保留在「CarNine 版权声明」中。
+
+本应用还使用 KCP（MIT），以及采用 Apache 2.0 的 AndroidX、Jetpack Compose、Material Icons、ZXing Android Embedded 和 ZXing Core。该页提供相应文本，源码目录 android/THIRD_PARTY_NOTICES.md 列出组件出处。

@@ -1,0 +1,12 @@
+QR scanning in CarWithin Android includes the following components:
+
+ZXing Android Embedded 4.3.0
+Copyright Journey Mobile Inc.
+https://github.com/journeyapps/zxing-android-embedded
+
+ZXing Core 3.4.1
+Copyright the ZXing authors and contributors.
+https://github.com/zxing/zxing
+
+The components are distributed under the Apache License, Version 2.0.
+A copy of that license is included in CarNine-LICENSE.txt in this directory.
